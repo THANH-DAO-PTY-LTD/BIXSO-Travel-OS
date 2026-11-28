@@ -4,6 +4,24 @@
   "description": "Plan a trip as days and stops, get suggestions with plain reasons, and record a traveller-host meetup with a receipt for each step.",
   "private": true,
   "license": "MIT",
+  "author": "Thanh Dao Pty Ltd",
+  "homepage": "https://github.com/THANH-DAO-PTY-LTD/BIXSO-Travel-OS#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/THANH-DAO-PTY-LTD/BIXSO-Travel-OS.git"
+  },
+  "bugs": {
+    "url": "https://github.com/THANH-DAO-PTY-LTD/BIXSO-Travel-OS/issues"
+  },
+  "keywords": [
+    "bixso",
+    "bixso-os",
+    "local-first",
+    "open-source",
+    "travel",
+    "itinerary",
+    "trip-planning"
+  ],
   "type": "module",
   "main": "src/trip.js",
   "bin": {

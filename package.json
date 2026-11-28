@@ -1,0 +1,19 @@
+{
+  "name": "bixso-travel-os",
+  "version": "0.1.0",
+  "description": "Plan a trip as days and stops, get suggestions with plain reasons, and record a traveller-host meetup with a receipt for each step.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "src/trip.js",
+  "bin": {
+    "travelos": "bin/travelos.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/weekend-trip.js"
+  }
+}

@@ -17,6 +17,14 @@ The software is provided under the MIT license. Nothing in that license or in th
 - **Builders:** developers of itinerary, tour-operator or host-platform apps can use the trip model, the explainable suggestion rules and the consent-first meetup flow.
 - **Travellers and hosts:** tell us whether reasons make a suggestion easier to trust.
 
+<!-- bixso-os-origin:start -->
+## Where this comes from
+
+These rules come from **[WikiStay](https://wikistay.com)**, a journey planning and local host app that BIXSO is building (in development). This repository is the open concept and a lite reference implementation of its rules: plain functions, local files and no accounts. The product adds what a real service needs, such as accounts, hosting and support, and it is still being built.
+
+Ideas and changes made here are reviewed for WikiStay as well. See this project's [roadmap](docs/ROADMAP.md) and [how BIXSO OS is run](https://github.com/THANH-DAO-PTY-LTD/.github/blob/main/GOVERNANCE.md).
+<!-- bixso-os-origin:end -->
+
 ## Try it
 
 Use Node.js 22 or later. There are no dependencies to install.

@@ -23,6 +23,10 @@ test('days and stops change without touching the original trip', () => {
   assert.throws(() => t.addStop(a, 3, pier), code('DAY_NOT_FOUND'))
   assert.throws(() => t.addStop(a, 0, { ...pier, lat: 120 }), code('GEO_INVALID'))
   assert.throws(() => t.createTrip({ startDate: '5/12/2026' }), code('DATE_INVALID'))
+  assert.throws(() => t.addStop(a, 0, pier, { costAud: -5 }), code('COST_INVALID'))
+  assert.throws(() => t.addStop(a, 0, pier, { costAud: 'abc' }), code('COST_INVALID'))
+  assert.equal(t.addStop(a, 0, pier, { costAud: '' }).days[0].stops[0].costAud, null)
+  assert.equal(t.addStop(a, 0, pier, { costAud: '12.5' }).days[0].stops[0].costAud, 12.5)
 })
 
 test('stops move, finish and report progress', () => {

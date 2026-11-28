@@ -72,6 +72,8 @@ export function makeStop(place, { note = '', time = null, costAud = null } = {})
   if (!Number.isFinite(lng) || !Number.isFinite(lat) || Math.abs(lat) > 90 || Math.abs(lng) > 180) {
     throw travelError('GEO_INVALID', 'A stop needs a valid longitude and latitude')
   }
+  const cost = costAud === null || costAud === undefined || costAud === '' ? null : Number(costAud)
+  if (cost !== null && (!Number.isFinite(cost) || cost < 0)) throw travelError('COST_INVALID', 'Cost is a number of zero or more')
   return {
     placeId: String(place.id || place.name),
     name: String(place.name),
@@ -79,7 +81,7 @@ export function makeStop(place, { note = '', time = null, costAud = null } = {})
     geo: { lng, lat },
     note: String(note),
     time,
-    costAud: costAud === null ? null : Number(costAud),
+    costAud: cost,
     status: 'upcoming',
     arrivedAt: null,
   }

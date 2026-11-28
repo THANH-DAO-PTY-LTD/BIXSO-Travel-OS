@@ -1,5 +1,7 @@
 # BIXSO Travel OS
 
+![BIXSO Travel OS: real demo output of BIXSO Travel OS with fictional data](docs/media/bixso-travel-os.png)
+
 Plan a trip as days and stops, see suggestions that explain themselves, and record a meetup with a local host step by step. It is for travellers, small tour operators and hosts who want a plan and an agreement that both sides can read.
 
 - **Days and stops.** Add, move, note and finish stops; each day shows progress and an indicative cost. Completed trips stop changing.

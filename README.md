@@ -12,6 +12,11 @@ Plan a trip as days and stops, see suggestions that explain themselves, and reco
 
 The software is provided under the MIT license. Nothing in that license or in this repository excludes, restricts or modifies any right or remedy you have under the Australian Consumer Law, or any other law, that cannot lawfully be excluded.
 
+## Who it's for
+
+- **Builders:** developers of itinerary, tour-operator or host-platform apps can use the trip model, the explainable suggestion rules and the consent-first meetup flow.
+- **Travellers and hosts:** tell us whether reasons make a suggestion easier to trust.
+
 ## Try it
 
 Use Node.js 22 or later. There are no dependencies to install.
